@@ -1,21 +1,21 @@
 // Grid constants
-const rows = 12;
-const columns = 12;
-const epsilon = 10;
-const gap = 100;
-let canvasWidth;
-let canvasHeight;
-let squareSize;
-let availableLocations = [];
+export const rows = 12;
+export const columns = 12;
+export const epsilon = 10;
+export const gap = 100;
+export let canvasWidth;
+export let canvasHeight;
+export let squareSize;
+export let availableLocations = [];
 
-function gridSetup() {
+export function gridSetup() {
 	createLocations()
 	canvasWidth = windowWidth/2;
 	canvasHeight = windowHeight/2; 
 	// Check wether the rows or the columns are the limiting factor
 	squareSize = min(canvasWidth/rows, canvasHeight/columns);
 }
-function drawGrid() {
+export function drawGrid() {
 	translate(0,0,0 );
 	fill(200,200,200);
 	// loops over all coordinates.
@@ -28,7 +28,7 @@ function drawGrid() {
 	}
 }
 
-function createLocations() {
+export function createLocations() {
 	// UNnlike a regular array is 1-indexxed to simplify other functions
 	for (let row = 1; row < rows + 1; row++) {
 		availableLocations[row] = [];

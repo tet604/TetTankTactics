@@ -1,4 +1,4 @@
- export class tank { //remember to make actions lose AP***
+ class tank { //remember to make actions lose AP***
 	constructor(player) {
 		this.location = {x:1,y:1},
 		this.hp = 3,
@@ -77,7 +77,7 @@
 	  }
 }
 
-export function isLocationAvailable(location) {
+function isLocationAvailable(location) {
 	if (location == false || location === undefined) {
 		return false;
 	}

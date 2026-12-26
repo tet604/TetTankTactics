@@ -1,7 +1,3 @@
-import 'tanks.js'
-import 'grid.js'
-import 'terminal.js'
-
 let cam;
 let tanks = [];
 
@@ -33,3 +29,5 @@ function keyTyped() {
 		terminal.enter();
   } 
 }
+
+

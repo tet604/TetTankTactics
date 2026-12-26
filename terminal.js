@@ -1,4 +1,4 @@
-export class terminal {
+class terminal {
 	constructor() {
 		this.history = []; //array of past inputs
 		this.input;
@@ -62,7 +62,7 @@ export class terminal {
 }
 
 // Commands
-export const moveCommand = ['M', 'G', 'GO', 'MOVE'];
-export const shootCommand = ['S', 'SHOOT', 'FIGHT'];
-export const aidCommand = ['A', 'AID'];
-export const helpCommand = ['H','HELP', 'INFO', 'COMMANDS'];
+const moveCommand = ['M', 'G', 'GO', 'MOVE'];
+const shootCommand = ['S', 'SHOOT', 'FIGHT'];
+const aidCommand = ['A', 'AID'];
+const helpCommand = ['H','HELP', 'INFO', 'COMMANDS'];
